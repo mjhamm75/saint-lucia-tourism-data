@@ -11,6 +11,7 @@ All establishments, people and figures in the demo data are fictional.
 | `backend/` | Java 21 · Spring Boot · Maven · H2 database. All business rules live here. |
 | `frontend/` | Next.js · TypeScript · shadcn/ui · Tailwind. Screens only; it calls the backend through `/api`. |
 | `GLOSSARY.md` | The domain terms used everywhere (Establishment, Return, Reporting Period, Flag, Benchmark, ...). |
+| `docs/PRD.md` | The product requirements: problem, user stories, decisions, scope. |
 | `docs/adr/` | Short records of the main design decisions and why they were made. |
 
 ## Running it
